@@ -54,7 +54,7 @@ h1 span:last-child{font-size:clamp(1.9rem,6.6vw,4.3rem);font-weight:600;color:#f
 .first dt{font-weight:700;font-size:1.3rem;text-align:right}
 
 /* people */
-.people{width:var(--w);margin:0 auto 6rem}
+.people{width:var(--w);margin:0 auto 3rem}
 .people .plate{width:fit-content}
 #faces{list-style:none;padding:0;margin-top:1.6rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1.1rem}
 #faces button{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;height:100%;background:#000;color:#fff;border-radius:6px;overflow:hidden;box-shadow:0 6px 12px #0004}
@@ -66,7 +66,7 @@ h1 span:last-child{font-size:clamp(1.9rem,6.6vw,4.3rem);font-weight:600;color:#f
 #faces .on{box-shadow:0 0 0 5px var(--yellow)}
 
 /* sprayed on the wall, right above the platform */
-.tag{width:min(460px,78vw);margin:0 auto 3rem}
+.tag{width:92px;margin:0 auto 2rem}
 
 /* the platform edge */
 footer{background:#2e3135;color:#fff;border-top:26px solid var(--yellow);padding:2.2rem max(1rem,(100% - 1080px)/2) 3rem;display:grid;gap:.4rem}
