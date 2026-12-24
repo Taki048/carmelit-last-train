@@ -75,6 +75,9 @@ h1 span:last-child{font-size:clamp(1.9rem,6.6vw,4.3rem);font-weight:600;color:#f
 #faces .q{color:var(--amber)}
 #faces .on{box-shadow:0 0 0 5px var(--yellow)}
 
+/* sprayed on the wall, right above the platform */
+.tag{width:min(460px,78vw);margin:0 auto 3rem}
+
 /* the platform edge */
 footer{background:#2e3135;color:#fff;border-top:26px solid var(--yellow);padding:2.2rem max(1rem,(100% - 1080px)/2) 3rem;display:grid;gap:.4rem}
 
