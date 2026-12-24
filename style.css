@@ -53,6 +53,13 @@ h1 span:last-child{font-size:clamp(1.9rem,6.6vw,4.3rem);font-weight:600;color:#f
 .first dd span{unicode-bidi:isolate;white-space:nowrap}
 .first dt{font-weight:700;font-size:1.3rem;text-align:right}
 
+/* the campaign's notice */
+.notice{width:var(--w);margin:0 auto 6rem;background:var(--yellow);color:#000;border-radius:6px;padding:1.6rem 1.8rem;box-shadow:inset 0 0 0 3px var(--yellow),inset 0 0 0 5px #000,0 6px 12px #0003;display:flex;gap:1.5rem 2.5rem;align-items:center;justify-content:space-between}
+.notice h2{font-size:1.9rem;line-height:1.2;margin-bottom:.4rem}
+.notice p{max-width:52ch;text-wrap:pretty}
+.notice .go{background:#000;color:#fff}
+.notice .go:hover{background:var(--blue)}
+
 /* people */
 .people{width:var(--w);margin:0 auto 3rem}
 .people .plate{width:fit-content}
@@ -75,6 +82,7 @@ footer{background:#2e3135;color:#fff;border-top:26px solid var(--yellow);padding
   .sign{margin-top:3.2rem;padding:.8rem 1.4rem 1rem}
   .screen{padding:6px}
   .lead{flex-direction:column;align-items:stretch;text-align:start}
+  .notice{flex-direction:column;align-items:stretch}
   .go{text-align:center}
   .board{padding:1rem .7rem}
   .board li a{grid-template-columns:1fr auto;gap:.2rem 1rem;font-size:1.45rem}
