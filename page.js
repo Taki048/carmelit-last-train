@@ -31,9 +31,9 @@ for (const [id, name, line, file] of people) {
 }
 // light up the row for this computer
 const ua = navigator.userAgent, os = document.getElementById("os");
-if (/iPhone|iPad|Android/.test(ua) || (/Mac/.test(ua) && navigator.maxTouchPoints > 1)) {
-  os.textContent = "המשחק רץ על מחשב. שלחו לעצמכם את הקישור";
+if (/iPhone|iPad/.test(ua) || (/Mac/.test(ua) && navigator.maxTouchPoints > 1)) {
+  os.textContent = "אין גרסה לאייפון. שלחו לעצמכם את הקישור ושחקו במחשב";
 } else {
-  const me = /Windows/.test(ua) ? "win" : /Mac/.test(ua) ? "mac" : /Linux/.test(ua) ? "linux" : "";
+  const me = /Android/.test(ua) ? "android" : /Windows/.test(ua) ? "win" : /Mac/.test(ua) ? "mac" : /Linux/.test(ua) ? "linux" : "";
   document.querySelector(`[data-os="${me}"]`)?.classList.add("you");
 }

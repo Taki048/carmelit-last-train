@@ -49,7 +49,7 @@ h1 span:last-child{font-size:clamp(1.9rem,6.6vw,4.3rem);font-weight:600;color:#f
 .board li a:hover .act{background:#fff}
 .board #os{padding:.9rem .8rem 0;border-top:2px solid #33260c;font-size:1.6rem;line-height:1.2;color:#ffe2b0}
 .first{margin-top:1.6rem}
-.first dl{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;margin:1.2rem 0}
+.first dl{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem 2.4rem;margin:1.2rem 0}
 .first dd span{unicode-bidi:isolate;white-space:nowrap}
 .first dt{font-weight:700;font-size:1.3rem;text-align:right}
 
